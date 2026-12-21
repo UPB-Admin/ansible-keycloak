@@ -1,5 +1,9 @@
 ## Changelog
 
+### December 2026
+
+- Bump Keycloak to version 26.8.4.
+
 ### November 2026
 
 - Install `libuser` package required when running on Alma 10.
